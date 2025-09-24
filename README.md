@@ -17,7 +17,7 @@ This project is designed as a **portfolio-ready case study** that demonstrates h
 
 ## 🎯 Problem Statement
 
-Retailers like Canadian Tire continuously face the challenge of allocating limited marketing budgets across multiple channels. Without robust modelling, decisions about whether to spend more on **TV advertising**, **digital campaigns**, or **in-store promotions** may be driven by intuition rather than evidence.
+Retailers continuously face the challenge of allocating limited marketing budgets across multiple channels. Without robust modelling, decisions about whether to spend more on **TV advertising**, **digital campaigns**, or **in-store promotions** may be driven by intuition rather than evidence.
 
 Key business questions include:
 
@@ -35,7 +35,7 @@ Key business questions include:
    * What happens if we increase Digital spend by 20% and decrease TV by 10%?
    * How would store traffic change under seasonal peaks such as **holiday shopping periods**?
 
-By answering these questions with **Bayesian MMM**, we provide **decision support** for Canadian Tire executives and marketers to make **data-driven budget allocations**.
+By answering these questions with **Bayesian MMM**, we provide **decision support** for executives and marketers to make **data-driven budget allocations**.
 
 ---
 
@@ -140,7 +140,7 @@ Instead of single predictions, we get **distributions of outcomes**, reflecting 
   * Increasing Digital spend by 20% yields a **+12% lift in visits** (95% CI: \[8%, 16%]).
   * Cutting TV spend by 50% reduces visits by **\~20%** (95% CI: \[15%, 25%]).
 
-These results are **probabilistic**, meaning Canadian Tire executives can make decisions with a clear understanding of risks and uncertainties.
+These results are **probabilistic**, meaning executives can make decisions with a clear understanding of risks and uncertainties.
 
 ---
 
@@ -175,9 +175,3 @@ These results are **probabilistic**, meaning Canadian Tire executives can make d
 * Extend to **hierarchical Bayesian models** for multi-region comparisons (e.g., Ontario vs Alberta stores).
 * Integrate with **time-series Bayesian methods** (dynamic MMM).
 * Build a **Streamlit dashboard** for interactive budget allocation simulations.
-
----
-
-
-
-Would you like me to now **generate the synthetic dataset + starter notebook** so this project can be made fully runnable on GitHub? That way, you’ll have code, plots, and results to match this README.
